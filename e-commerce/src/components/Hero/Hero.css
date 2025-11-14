@@ -1,0 +1,75 @@
+.hero {
+    height: 70vh; /* Reduced height to fit within a single page */
+    background: linear-gradient(180deg, #fde1ff, #e1ffea22 60%);
+    display: flex;
+    align-items: center; /* Centers content vertically */
+    justify-content: space-between; /* Ensures proper spacing between left and right sections */
+    overflow: hidden; /* Prevents unwanted scrolling */
+    padding: 0 50px; /* Adds some padding to avoid edge overlap */
+}
+
+.hero-left {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 20px;
+    padding-left: 50px; /* Adjusted padding for a balanced look */
+    line-height: 1.1;
+}
+
+.hero-left h2 {
+    color: #090909;
+    font-size: 20px;
+    font-weight: 600;
+}
+
+.hero-left p {
+    color: #171717;
+    font-size: 50px; /* Reduced font size slightly */
+    font-weight: 600;
+}
+
+.hero-hand-icon {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.hero-hand-icon img {
+    width: 60px; /* Adjusted size for better proportions */
+}
+
+.hero-latest-btn {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+    width: 280px; /* Reduced width */
+    height: 50px; /* Reduced height */
+    border-radius: 75px;
+    margin-top: 20px;
+    background: #ff4141;
+    color: white;
+    font-size: 18px;
+    font-weight: 500;
+}
+
+.hero-right {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.hero-right img {
+    width: 95%; /* Slightly increased width */
+    max-height: 65vh; /* Slightly increased max height */
+    object-fit: contain; /* Maintains the aspect ratio */
+}
+.hero-right{
+    flex: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
